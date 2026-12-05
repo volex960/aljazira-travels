@@ -127,7 +127,7 @@ header.site .wrap{display:flex;align-items:center;gap:14px;min-height:70px}
 /* video */
 .videos{display:grid;gap:18px}
 .vcard{background:#0f2534;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow2);border:1px solid rgba(255,255,255,.07)}
-.vcard video{width:100%;display:block;aspect-ratio:16/9;background:#0b1a24;object-fit:cover}
+.vcard video{width:100%;height:auto;display:block;aspect-ratio:16/9;background:#0b1a24;object-fit:cover}
 .vcap{padding:16px 18px;color:#e8eef3}
 .vcap b{display:block;font-size:1rem}
 .vcap span{font-size:.85rem;color:#9fb6c5}
