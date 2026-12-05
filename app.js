@@ -174,7 +174,8 @@
       ['depart', d.depart], ['ret', d.ret], ['pax', d.pax], ['notes', d.notes]
     ];
     return rows.filter(function (r) { return r[1]; }).map(function (r) {
-      return '<div><span>' + T.summaryLabels[r[0]] + '</span><b>' + escapeHtml(r[1]) + '</b></div>';
+      var dir = (r[0] === 'phone' || r[0] === 'depart' || r[0] === 'ret') ? ' dir="ltr"' : '';
+      return '<div><span>' + T.summaryLabels[r[0]] + '</span><b' + dir + '>' + escapeHtml(r[1]) + '</b></div>';
     }).join('');
   }
   function escapeHtml(s) {
